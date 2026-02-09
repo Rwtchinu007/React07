@@ -1,0 +1,80 @@
+@import "tailwindcss";
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+form input::placeholder {
+  color: #ffffff;
+  font-size: 17px;
+  text-align: center;
+}
+.card {
+  height: 360px;
+  width: 260px;
+  background: linear-gradient(135deg, #764ba2, #667eea);
+  margin: 20px;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 auto;
+}
+.allCards::-webkit-scrollbar {
+  display: none;
+}
+.card .circle {
+  height: 120px;
+  width: 120px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  margin: 20px auto;
+}
+.circle img{
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+.card h1 {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+}
+.card h2 {
+  color: #a2d1ed;
+  font-size: 17px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+.card p{
+  color: #ffffff;
+  font-size: 14px;
+  text-align: center;
+  width: 90%;
+}
+.allCards{
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: 100%;
+  /* height: 60%; */
+  background-color: #181818;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+button.remove{
+  background-color: #e84a4a;
+  color: #ffffff;
+  border: none;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+  font-size: 14px;
+}
